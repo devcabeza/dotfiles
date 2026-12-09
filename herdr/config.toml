@@ -26,6 +26,7 @@ new_worktree = "prefix+w"
 open_worktree = "prefix+shift+w"
 split_vertical = "prefix+/"
 split_horizontal = "prefix+-"
+rename_tab = "prefix+,"
 
 [[keys.command]]
 key = "prefix+shift+e"
